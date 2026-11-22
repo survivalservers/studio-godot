@@ -1,0 +1,13 @@
+# The Asset Library's download is this folder as an archive: only the add-on goes in it (it carries its own LICENSE and
+# NOTICE). Godot's installer copies the download's files into the game's project, so nothing else at the top goes in.
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/CHANGELOG.md export-ignore
+/LICENSE export-ignore
+/LISTING.md export-ignore
+/NOTICE export-ignore
+/README.md export-ignore
+/SECURITY.md export-ignore
+/demo export-ignore
+/store export-ignore
+/project.godot export-ignore
